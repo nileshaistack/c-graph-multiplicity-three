@@ -1,0 +1,2 @@
+# No third-party dependencies.
+# This repository uses only the Python standard library.
